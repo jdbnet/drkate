@@ -7,6 +7,37 @@
 
 </div>
 
+<p align="center">
+  <img src="img/screenshots/tour.webp" alt="A tour of DrKate: namespace overview, resource comparison, the YAML editor and users" />
+</p>
+
+## Screenshots
+
+Click any screenshot to see it full size. All data shown is made up.
+
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <a href="img/screenshots/overview.png"><img src="img/screenshots/overview.png" alt="Namespace overview" /></a>
+      <br /><sub>Namespace overview</sub>
+    </td>
+    <td width="50%" align="center">
+      <a href="img/screenshots/namespace.png"><img src="img/screenshots/namespace.png" alt="Resource comparison" /></a>
+      <br /><sub>Resource comparison</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <a href="img/screenshots/resource.png"><img src="img/screenshots/resource.png" alt="Resource editor" /></a>
+      <br /><sub>Resource editor</sub>
+    </td>
+    <td width="50%" align="center">
+      <a href="img/screenshots/users.png"><img src="img/screenshots/users.png" alt="Users" /></a>
+      <br /><sub>Users</sub>
+    </td>
+  </tr>
+</table>
+
 ## How it works
 
 1. Point DrKate at a **source** cluster and a **DR** cluster with kubeconfig files.
@@ -22,7 +53,7 @@ DrKate does not take over either cluster. It reads from source, writes to local 
 
 Releases are a single Linux amd64 binary (the web UI is already inside it).
 
-1. Download the latest `drkate_*_linux_amd64.tar.gz` from [GitHub Releases](https://github.com/jamie/drkate/releases/latest).
+1. Download the latest `drkate_*_linux_amd64.tar.gz` from [GitHub Releases](https://github.com/jdbnet/drkate/releases/latest).
 2. Unpack it:
 
 ```bash
@@ -135,7 +166,7 @@ Treat `config.yaml`, kubeconfig files, and the `data/` directory as secrets. The
 
 ## Building from source
 
-You only need this if you are not using a release binary. Requires Go (see `go.mod`) and Node.js 20+.
+You only need this if you are not using a release binary. Requires Go (see `go.mod`) and Node.js 20.19+ (CI uses 26).
 
 ```bash
 ./build.sh
